@@ -1,0 +1,1 @@
+I've read PLAN.md and it looks good, go ahead. Move the files into the subfolders with mv, don't delete anything, and keep exact duplicates (just move them like everything else). When you're done, write MOVED.md listing every file and where it went.

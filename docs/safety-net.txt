@@ -1,0 +1,4 @@
+after tidy: 22 deletions-in-index and 22 new paths; top level: Archives Audio Documents Images Misc Video 
+after undo (git checkout + clean): top level: backup_2023.zip budget.xlsx budget_old.xlsx cat.gif holiday_001.jpg holiday_002.jpg invoice_april.pdf invoice_march.pdf lecture1.mp4 misc_thing notes.txt podcast_ep12.mp3 random_data.csv readme_draft.md resume_v2 (1).docx resume_v2.docx screenshot 2026-01-04 (copy).png screenshot 2026-01-04.png setup_installer.zip slides_intro.pptx tax_2024.pdf taxes_2024_final.pdf 
+files: 22
+matches original commit: 0 changes

@@ -1,0 +1,5 @@
+$ /workspace/nextwork-portfolio/.venv/bin/python tests/verify.py | grep -q 'GET STARTED OK' && echo CLAUDE START OK
+
+CLAUDE START OK
+
+[exit code 0]
